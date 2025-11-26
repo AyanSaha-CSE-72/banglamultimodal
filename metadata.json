@@ -1,0 +1,7 @@
+{
+  "name": "BanglaMultimodal",
+  "description": "BD's First Open Multimodal AI Assistant supporting Text, Vision, and Audio in Bangla.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
